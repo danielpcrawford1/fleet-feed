@@ -1,0 +1,333 @@
+{
+ "generatedAt": "2026-12-26T13:47:51Z",
+ "stats": {
+  "agents": 8,
+  "working": 0,
+  "runs24h": 0,
+  "tasksCompleted": 450
+ },
+ "agents": [
+  {
+   "name": "Beethoven",
+   "role": "Project manager",
+   "runtime": "ChatGPT",
+   "state": "idle",
+   "lastActive": "2026-12-07T16:34:11.715Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Ren",
+   "role": "QA engineer",
+   "runtime": "Codex",
+   "state": "idle",
+   "lastActive": "2026-12-14T04:55:20.390Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Hopper",
+   "role": "Engineer",
+   "runtime": "Claude",
+   "state": "idle",
+   "lastActive": "2026-12-07T15:59:35.769Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Mozart",
+   "role": "Chief orchestrator",
+   "runtime": "Claude",
+   "state": "idle",
+   "lastActive": "2026-12-07T05:24:48.459Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Stimpy",
+   "role": "QA engineer",
+   "runtime": "Codex",
+   "state": "idle",
+   "lastActive": "2026-12-14T04:55:05.761Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Constanze",
+   "role": "UI designer",
+   "runtime": "ChatGPT",
+   "state": "idle",
+   "lastActive": "2026-12-14T04:57:44.613Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Gauss",
+   "role": "Analyst",
+   "runtime": "Claude",
+   "state": "idle",
+   "lastActive": "2026-12-06T15:24:43.762Z",
+   "runs24h": 0
+  },
+  {
+   "name": "Lovelace",
+   "role": "Developer",
+   "runtime": "Codex",
+   "state": "idle",
+   "lastActive": "2026-12-14T04:57:28.160Z",
+   "runs24h": 0
+  }
+ ],
+ "directors": [
+  "Beethoven",
+  "Mozart"
+ ],
+ "links": [
+  {
+   "from": "Beethoven",
+   "to": "Constanze",
+   "open": false,
+   "live": false
+  },
+  {
+   "from": "Beethoven",
+   "to": "Hopper",
+   "open": true,
+   "live": false
+  }
+ ],
+ "events": [
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-14T04:57:44.613Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-14T04:55:05.761Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-14T04:55:20.390Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-14T04:57:28.160Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "hit a snag and will retry",
+   "kind": "warn",
+   "at": "2026-12-14T04:50:51.004Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "hit a snag and will retry",
+   "kind": "warn",
+   "at": "2026-12-14T04:50:50.545Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-12T03:22:51.458Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "hit a snag and will retry",
+   "kind": "warn",
+   "at": "2026-12-12T03:22:37.505Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-12T03:21:34.009Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T03:22:23.487Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T03:19:27.518Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T03:19:53.903Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-12T03:21:14.448Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-12T03:21:44.297Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T03:18:39.449Z"
+  },
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-12T01:45:48.996Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:44:53.294Z"
+  },
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-12T01:44:13.487Z"
+  },
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-12T01:43:29.855Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:48:31.433Z"
+  },
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-12T01:43:23.833Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:48:03.819Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:46:43.085Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:45:43.201Z"
+  },
+  {
+   "agent": "Lovelace",
+   "text": "finished a build run",
+   "kind": "ok",
+   "at": "2026-12-12T01:43:57.608Z"
+  },
+  {
+   "agent": "Constanze",
+   "text": "finished a design run",
+   "kind": "ok",
+   "at": "2026-12-11T23:43:25.270Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-11T23:37:14.754Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-11T23:37:45.529Z"
+  },
+  {
+   "agent": "Ren",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-11T23:37:08.066Z"
+  },
+  {
+   "agent": "Stimpy",
+   "text": "finished a QA pass",
+   "kind": "ok",
+   "at": "2026-12-11T23:36:39.743Z"
+  }
+ ],
+ "activity": [
+  {
+   "date": "2026-12-13",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-14",
+   "runs": 6
+  },
+  {
+   "date": "2026-12-15",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-18",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-19",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-20",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-21",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-23",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-25",
+   "runs": 0
+  },
+  {
+   "date": "2026-12-26",
+   "runs": 0
+  }
+ ]
+}
